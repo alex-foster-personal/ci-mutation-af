@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 332" width="860" height="332" role="img" aria-label="The tool breaks a safety check on purpose and no test notices; after one test is added, every break is caught." data-look="0.96 6.82 8.02 13.89">
+<title>ci-mutation-af</title>
+<style>text{font:13px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#dfe5ee}.l{font:600 13px -apple-system,Segoe UI,Helvetica,Arial,sans-serif;fill:#1b2130}
+.h{font:600 12px -apple-system,Segoe UI,Helvetica,Arial,sans-serif;fill:#8b97a9}.p{fill:#6fd08c}.c{fill:#fff}.s{opacity:0}.m{opacity:.36}.a{animation:a 14.64s ease-in-out infinite}
+@keyframes s0{0%,2.73%{opacity:0}3.76%,47.28%{opacity:1}48.65%,100%{opacity:0}}
+@keyframes o0{0%,9.72%{opacity:0}10.75%,100%{opacity:1}}
+@keyframes w0{0%,3.41%{width:0}9.04%,100%{width:262px}}
+.s0{animation:s0 14.64s linear infinite}.o0{animation:o0 14.64s linear infinite}.w0{animation:w0 14.64s linear infinite}
+@keyframes h00{0%,15.19%{opacity:0}16.89%,100%{opacity:.36}}.h00{animation:h00 14.64s linear infinite}
+@keyframes h01{0%,25.43%{opacity:0}27.14%,100%{opacity:.36}}.h01{animation:h01 14.64s linear infinite}
+@keyframes s1{0%,49.67%{opacity:0}50.70%,95.56%{opacity:1}96.93%,100%{opacity:0}}
+@keyframes o1{0%,59.23%{opacity:0}60.26%,100%{opacity:1}}
+@keyframes w1{0%,50.36%{width:0}58.55%,100%{width:771px}}
+.s1{animation:s1 14.64s linear infinite}.o1{animation:o1 14.64s linear infinite}.w1{animation:w1 14.64s linear infinite}
+@keyframes h10{0%,64.70%{opacity:0}66.40%,100%{opacity:.36}}.h10{animation:h10 14.64s linear infinite}
+@keyframes h11{0%,74.94%{opacity:0}76.65%,100%{opacity:.36}}.h11{animation:h11 14.64s linear infinite}
+@keyframes a{0.00%{transform:translate(770px,272px)}11.09%{transform:translate(770px,272px)}15.87%{transform:translate(325px,129px)}21.33%{transform:translate(325px,129px)}26.11%{transform:translate(451px,243px)}47.28%{transform:translate(451px,243px)}60.60%{transform:translate(451px,243px)}65.38%{transform:translate(310px,129px)}70.84%{transform:translate(310px,129px)}75.62%{transform:translate(458px,243px)}95.56%{transform:translate(458px,243px)}100.00%{transform:translate(770px,272px)}}
+@keyframes b{0%{width:0}100%{width:860px}}.b{animation:b 14.64s linear infinite}
+@media (prefers-reduced-motion:reduce){.s,.s *,.a,.b{animation:none}.s0{opacity:1}.a,.b{opacity:0}}</style>
+<clipPath id="r"><rect width="860" height="332" rx="12"/></clipPath>
+<g clip-path="url(#r)"><rect width="860" height="332" fill="#161b26"/><rect class="b" y="329" height="3" width="860" fill="#f5b83d" opacity=".55"/></g>
+<circle cx="20" cy="18" r="5.5" fill="#ff5f57"/><circle cx="38" cy="18" r="5.5" fill="#febc2e"/><circle cx="56" cy="18" r="5.5" fill="#28c840"/>
+<text x="430.0" y="22" text-anchor="middle" class="h">ci-mutation-af</text>
+<g class="s s0"><rect x="22" y="40" width="344" height="25" rx="12.5" fill="#f5b83d"/><text x="194.1" y="57" text-anchor="middle" class="l">It broke a safety check and no test noticed</text>
+<clipPath id="c0"><rect class="w0" x="37.7" y="68" height="20" width="262"/></clipPath>
+<text x="22" y="82" class="p">$</text><text x="37.7" y="82" class="c" clip-path="url(#c0)" xml:space="preserve" textLength="258.4">ci-mutation-af run booking-guards</text><g class="o0">
+<rect class="m h00" x="35.2" y="113.6" width="294.7" height="19" rx="4" fill="#ff5f57"/>
+<rect class="m h01" x="411.0" y="227.6" width="44.1" height="19" rx="4" fill="#ff5f57"/>
+<text x="22" y="108.6" class="t" xml:space="preserve" textLength="250.6">== booking-guards (hand) book.sh</text>
+<text x="22" y="127.6" class="t" xml:space="preserve" textLength="305.4">  [SURVIVED] booking-guards minimum-off</text>
+<text x="22" y="146.6" class="t" xml:space="preserve" textLength="297.5">  [killed] booking-guards capacity-off</text>
+<text x="22" y="165.6" class="t" xml:space="preserve" textLength="321.0">  [killed] booking-guards capacity-always</text>
+<text x="22" y="184.6" class="t" xml:space="preserve" textLength="352.4">  [killed] booking-guards capacity-off-by-one</text>
+<text x="22" y="203.6" class="t" xml:space="preserve" textLength="751.7">| target | kind | mutants | killed | survived | equivalent | timeout | no tests | score | secs |</text>
+<text x="22" y="222.6" class="t" xml:space="preserve" textLength="321.0">|---|---|---|---|---|---|---|---|---|---|</text>
+<text x="22" y="241.6" class="t" xml:space="preserve" textLength="493.3">| booking-guards | hand | 4 | 3 | 1 | 0 | 0 | 0 | 75.0% | 0.4 |</text>
+<text x="22" y="279.6" class="t" xml:space="preserve" textLength="328.9">booking-guards not killed (1): minimum-off</text></g></g>
+<g class="s s1"><rect x="22" y="40" width="344" height="25" rx="12.5" fill="#f5b83d"/><text x="194.1" y="57" text-anchor="middle" class="l">Add the missing test: every break is caught</text>
+<clipPath id="c1"><rect class="w1" x="37.7" y="68" height="20" width="771"/></clipPath>
+<text x="22" y="82" class="p">$</text><text x="37.7" y="82" class="c" clip-path="url(#c1)" xml:space="preserve" textLength="767.3">echo &#x27;[ &quot;$(rc 0 5)&quot; = 2 ] || fail &quot;zero&quot;&#x27; &gt;&gt; tests/test_book.sh; ci-mutation-af run booking-guards</text><g class="o1">
+<rect class="m h10" x="35.2" y="113.6" width="279.1" height="19" rx="4" fill="#28c840"/>
+<rect class="m h11" x="411.0" y="227.6" width="52.0" height="19" rx="4" fill="#28c840"/>
+<text x="22" y="108.6" class="t" xml:space="preserve" textLength="250.6">== booking-guards (hand) book.sh</text>
+<text x="22" y="127.6" class="t" xml:space="preserve" textLength="289.7">  [killed] booking-guards minimum-off</text>
+<text x="22" y="146.6" class="t" xml:space="preserve" textLength="297.5">  [killed] booking-guards capacity-off</text>
+<text x="22" y="165.6" class="t" xml:space="preserve" textLength="321.0">  [killed] booking-guards capacity-always</text>
+<text x="22" y="184.6" class="t" xml:space="preserve" textLength="352.4">  [killed] booking-guards capacity-off-by-one</text>
+<text x="22" y="203.6" class="t" xml:space="preserve" textLength="751.7">| target | kind | mutants | killed | survived | equivalent | timeout | no tests | score | secs |</text>
+<text x="22" y="222.6" class="t" xml:space="preserve" textLength="321.0">|---|---|---|---|---|---|---|---|---|---|</text>
+<text x="22" y="241.6" class="t" xml:space="preserve" textLength="501.1">| booking-guards | hand | 4 | 4 | 0 | 0 | 0 | 0 | 100.0% | 0.4 |</text></g></g>
+<g class="a"><path d="M0 0 L0 19 L5 14.6 L8.6 22.4 L12 20.9 L8.5 13.3 L15 13 Z" fill="#f5b83d" stroke="#1b2130" stroke-width="1.4"/></g>
+</svg>

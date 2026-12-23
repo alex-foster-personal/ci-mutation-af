@@ -4,6 +4,8 @@
 
 Started Thu 1 Oct 2026 as a private tool. This public copy was cleaned up and published, with a fresh history, on Wed 23 Dec 2026.
 
+![The tool breaks a safety check on purpose and no test notices; after one test is added, every break is caught.](docs/demo.svg)
+
 ## Requirements
 
 - Linux or macOS with `bash` and `git`
