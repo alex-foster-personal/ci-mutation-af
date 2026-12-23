@@ -1,0 +1,45 @@
+# Example configuration. Paths are relative to the directory given by --repo
+# (by default the root of the git checkout).
+
+# Optional settings, shown with their defaults:
+# base: origin/main          # what `changed` diffs against
+# mutmut: mutmut==3.8.0
+# pytest: pytest==9.1.1      # the pytest that mutmut targets run under
+# timeout_factor: 10         # a hand mutant may take this many times the unmutated run
+# timeout_floor_s: 60        # ... and never less than this many seconds
+
+targets:
+  - name: booking-guards
+    kind: hand
+    path: book.sh                     # the file to break
+    copy: [book.sh, tests]            # tracked paths the test needs
+    test: bash tests/test_book.sh     # run inside the temporary copy
+    watch: ['book.sh', 'tests/*']     # `changed` runs this target when these change
+    mutations:
+      - id: minimum-off
+        find: 'if [ "$wanted" -lt 1 ]; then'
+        replace: 'if false; then'
+      - id: capacity-off
+        find: 'if [ "$wanted" -gt "$free" ]; then'
+        replace: 'if false; then'
+      - id: capacity-always
+        find: 'if [ "$wanted" -gt "$free" ]; then'
+        replace: 'if true; then'
+      - id: capacity-off-by-one
+        find: '"$wanted" -gt "$free"'
+        replace: '"$wanted" -ge "$free"'
+
+  - name: row-gates
+    kind: mutmut
+    path: seats/rows.py
+    workdir: seats                    # copied to a temporary directory and mutated there
+    tests: [test_rows.py]             # relative to workdir
+    # also_copy: [fixtures]           # other tracked paths in workdir that the tests read
+    select: 'rows.x_gate_*'           # mutmut name glob: module.x_function
+    watch: ['seats/*']
+
+# Survivors that no test can kill, each with a one-line reason:
+# equivalent:
+#   - target: booking-guards
+#     mutant: some-mutation-id
+#     reason: "why this mutant behaves exactly like the original"

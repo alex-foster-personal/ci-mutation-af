@@ -1,0 +1,22 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "ci-mutation-af"
+version = "0.1.0"
+description = "Mutation testing for the guards in a repository, built to run in CI."
+readme = "README.md"
+license = "Apache-2.0"
+authors = [{ name = "Alex Foster" }]
+requires-python = ">=3.10"
+dependencies = ["pyyaml>=6"]
+
+[project.scripts]
+ci-mutation-af = "ci_mutation_af.mutate:main"
+
+[dependency-groups]
+dev = ["pytest==9.1.1"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
